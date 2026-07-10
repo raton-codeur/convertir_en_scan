@@ -17,7 +17,7 @@ ajouter un raccourci avec automator
 		exécuter un script shell
 			donnée en entrée comme arguments
 
-			/Users/quentinhauuy/code/scan/.venv/bin/python /Users/quentinhauuy/code/scan/main.py "$@"
+			/Users/quentinhauuy/convertir_en_scan/.venv/bin/python /Users/quentinhauuy/code/convertir_en_scan/main.py "$@"
 
 		enregistrer sous "convertir en scan"
 
